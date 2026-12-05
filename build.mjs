@@ -16,6 +16,8 @@ const SECTIONS = [
   { id: "sculpture", title: "Sculpture" },
   { id: "tattoo", title: "Tattoo" },
   { id: "other", title: "Other" },
+  { id: "woodwork", title: "Woodwork" },
+  { id: "ceramics", title: "Ceramics" },
 ];
 
 const EXTENSIONS = new Set([".jpg", ".jpeg", ".png", ".webp"]);
